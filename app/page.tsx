@@ -154,12 +154,12 @@ export default function Home() {
   ]
 
   const carouselItems = [
-    { id: '1', image: '/works/calico.png', },
-    { id: '2', image: '/works/Cecil Iteration Sequence.png', },
-    { id: '3', image: '/banner.png', },
+    { id: '1', image: '/projectAssets/other/calico.png', },
+    { id: '2', image: '/projectAssets/fmn/Cecil Iteration Sequence.png', },
+    { id: '3', image: '/projectAssets/queue/queue character ideas final.png', },
     { id: '4', image: '/banner.png', },
-    { id: '5', image: '/works/calico.png', },
-    { id: '6', image: '/works/Cecil Iteration Sequence.png', },
+    { id: '5', image: '/projectAssets/fmn/Combat Design.png', },
+    { id: '6', image: '/projectAssets/fmn/Sorcha City View.png', },
   ];
 
   const [active, setActive] = useState("favorites");
