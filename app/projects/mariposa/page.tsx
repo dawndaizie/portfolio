@@ -5,9 +5,10 @@ import ProjectNav from "../../../components/projectNav";
 
 const navSections = [
     { id: "overview", label: "Overview" },
-    { id: "process", label: "Process" },
-    { id: "final", label: "Final" },
-    { id: "thoughts", label: "Thoughts" },
+    { id: "attempt1", label: "Attempt 1" },
+    { id: "attempt2", label: "Attempt 2" },
+    { id: "attempt3", label: "Attempt 3" },
+    { id: "reflection", label: "Reflection" },
 ];
 
 export default function Mariposa() {
@@ -111,25 +112,42 @@ export default function Mariposa() {
                 tags={navSections} />
 
 
-            <section id="overview" className="min-h-screen max-w-screen items-center text-center">
+            <section id="overview" className="min-h-screen max-w-screen items-center text-center w-[80%]">
                 <h1 className="text-4xl font-space m-2">OVERVIEW</h1>
+                If you ever been around me for more than five minutes, you'd realize that I tend to be a little quirky.
+                And one of those quirks is that I like to meow to songs. Weird, yes. But haven't you ever seen the videos of people making
+                "meow covers" of popular songs? Or even using the oiia spinning cat to replicate a song's melody? It's a... thing!
+                So, I thought, hey, what if there was something that could automatically do that? And thus, the plan for mariposa was born.
+
+                Scope:
+                - multiple modules - meowing, animal crossing, tomadachi
+                - User can upload and download files
             </section>
 
 
-            <section id="res" className="min-h-screen max-w-screen items-center text-center">
-                <h1 className="text-4xl font-space m-2">RESEARCH</h1>
+            <section id="attempt1" className="min-h-screen max-w-screen items-center text-center w-[80%]">
+                <h1 className="text-4xl font-space m-2">attempt1</h1>
+                solamente using ts and web audio API - first product that changed song into pitched beeps.
+
+
             </section>
 
-            <section id="process" className="min-h-screen max-w-screen items-center text-center">
-                <h1 className="text-4xl font-space m-2">PROCESS</h1>
+            <section id="attempt2" className="min-h-screen max-w-screen items-center text-center w-[80%]">
+                implementation of rust/wasm , using different modules for different types of audio transposition
+                Keeps current constraints of songs under 60 sec
+
+
             </section>
 
-            <section id="final" className="min-h-screen max-w-screen items-center text-center">
-                <h1 className="text-4xl font-space m-2">FINAL</h1>
+            <section id="attempt3" className="min-h-screen max-w-screen items-center text-center w-[80%]">
+                Complexity of rust/wasm, looking at prior research and new equations to understand...
+                Researching key works :
+                "An Effective Approach for Vocal Melody Extraction from Polyphonic Music on GPU" by Yao et al (2013)
+                "Vocality-Sensitive Melody Extraction from Popular Songs" by Chien and Wang (2022)
             </section>
 
-            <section id="thoughts" className="min-h-screen max-w-screen items-center text-center">
-                <h1 className="text-4xl font-space m-2">THOUGHTS</h1>
+            <section id="reflection" className="min-h-screen max-w-screen items-center text-center w-[80%]">
+                <h1 className="text-4xl font-space m-2">REFLECTION</h1>
             </section>
 
         </main>

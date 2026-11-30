@@ -5,6 +5,7 @@ import ProjectNav from "../../../components/projectNav";
 
 const navSections = [
     { id: "overview", label: "Overview" },
+    { id: "research", label: "Research" },
     { id: "process", label: "Process" },
     { id: "final", label: "Final" },
     { id: "thoughts", label: "Thoughts" },
@@ -118,19 +119,19 @@ export default function SmartEvaluator() {
             </section>
 
 
-            <section id="res" className="min-h-screen max-w-screen items-center text-center">
+            <section id="research" className="min-h-screen max-w-screen items-center text-center w-[80%]">
                 <h1 className="text-4xl font-space m-2">RESEARCH</h1>
             </section>
 
-            <section id="process" className="min-h-screen max-w-screen items-center text-center">
+            <section id="process" className="min-h-screen max-w-screen items-center text-center w-[80%]">
                 <h1 className="text-4xl font-space m-2">PROCESS</h1>
             </section>
 
-            <section id="final" className="min-h-screen max-w-screen items-center text-center">
+            <section id="final" className="min-h-screen max-w-screen items-center text-center w-[80%]">
                 <h1 className="text-4xl font-space m-2">FINAL</h1>
             </section>
 
-            <section id="final" className="min-h-screen max-w-screen items-center text-center">
+            <section id="final" className="min-h-screen max-w-screen items-center text-center w-[80%]">
                 <h1 className="text-4xl font-space m-2">THOUGHTS</h1>
             </section>
 

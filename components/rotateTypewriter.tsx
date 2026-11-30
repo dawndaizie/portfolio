@@ -15,7 +15,7 @@ type RotateTypewriterProps = {
 export default function RotateTypewriter({
   array,
   className = '',
-  startDelay = 900,
+  startDelay = 900, // add delay
   typeSpeed = 55,
   deleteSpeed = 28,
   pauseTime = 1800,

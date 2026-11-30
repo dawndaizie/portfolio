@@ -129,7 +129,12 @@ export default function SkinToSkin() {
                     #B3C9D6
                     #F2EFE2
                     #2D3536
-                    #697C70                        </div>
+                    #697C70                        
+                    </div>
+                I have ALWAYS suffered with acne. I am STILL suffering with acne.
+                Only recently have I been able to calm down my breakouts, and by "calm down",
+                it's as angry as a chihuahua, compared to it's lion level anger from before.
+
             </section>
 
 

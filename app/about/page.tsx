@@ -99,7 +99,7 @@ export default function About() {
                     </div>
 
                     <div className="grid grid-cols-1 lg:grid-cols-2">
-                        {/* Left page */}
+                        {/* left page */}
                         <div className="relative flex min-w-0 flex-col items-center border-b border-(--blackbean)/15 px-6 py-8 text-center sm:px-8 lg:border-r lg:border-b-0 lg:py-10">
                             <div className="relative w-40 -rotate-3 border border-(--blackbean)/15 bg-white p-2 pb-6 shadow-sm transition-transform duration-200 hover:-rotate-6 motion-reduce:transition-none sm:w-48">
                                 <div
@@ -109,7 +109,7 @@ export default function About() {
 
                                 <Image
                                     src="/aboutSection/me.jpg"
-                                    alt="Portrait of Dawniqueca"
+                                    alt="portrait of me"
                                     width={400}
                                     height={400}
                                     sizes="(min-width: 640px) 176px, 144px"
@@ -163,7 +163,7 @@ export default function About() {
                             </div>
                         </div>
 
-                        {/* Right page */}
+                        {/* right page */}
                         <div className="flex min-w-0 flex-col px-6 py-8 sm:px-8 lg:px-10 lg:py-10">
                             <p className="mb-4 font-dot text-[10px] uppercase tracking-[0.15em] text-(--blackbean)/60">
                                 a short introduction
@@ -195,7 +195,9 @@ export default function About() {
                                 <p>
                                     Whether I'm developing a game, animating a
                                     character, or designing an interface, I care about
-                                    creating experiences with personality.
+                                    creating experiences with personality. I also love 
+                                    researching and making sure my work is informed and 
+                                    builds upon key ideas.
                                 </p>
                             </div>
 

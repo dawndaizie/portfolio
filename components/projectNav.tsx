@@ -21,6 +21,7 @@ export default function ProjectNav({
 
   return (
     <>
+      {/* Mobile */}
       <div
         className={`fixed top-1/3 z-40 flex items-center transition-transform duration-300 xl:hidden ${mobileOpen ? "translate-x-0" : "-translate-x-[calc(100%-2.5rem)]"
           } left-0`}
@@ -28,7 +29,7 @@ export default function ProjectNav({
 
         <div className="relative w-44 rounded-r-lg bg-(--ivory) p-4 text-(--blackbean) shadow-xl ring-1 ring-(--tea)/50">
 
-          <div className="absolute -top-3 right-4 h-6 w-6 rounded-full bg-(--wisteria) shadow-md ring-2 ring-rose-700">
+          <div className="absolute -top-3 right-4 h-6 w-6 rounded-full bg-(--wisteria) shadow-md ring-2 ring-(--wisteria)">
             <div className="absolute top-1 left-1 h-2 w-2 rounded-full bg-(--ivory)/70" />
           </div>
 
@@ -43,7 +44,7 @@ export default function ProjectNav({
                   onClick={() => scrollTo(tag.id)}
                   className="w-full text-left transition-colors hover:text-(--wisteria) active:scale-95"
                 >
-                  ᝰ {tag.label}
+                  ⤷ {tag.label}
                 </button>
               </li>
             ))}
@@ -65,7 +66,7 @@ export default function ProjectNav({
 
 
 
-
+      {/* Desktop */}
       <aside
         className="pointer-events-none sticky top-28 z-30 hidden h-0 w-full justify-start xl:flex"
       >
