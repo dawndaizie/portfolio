@@ -136,6 +136,10 @@ export default function Mariposa() {
                 implementation of rust/wasm , using different modules for different types of audio transposition
                 Keeps current constraints of songs under 60 sec
 
+                When it was coming out too wonky,
+                I attempted a blend of the original song and the transposition - adding three sliders: original song, character voice, and character transpose (Explain each one)
+                
+
 
             </section>
 
@@ -143,7 +147,7 @@ export default function Mariposa() {
                 Complexity of rust/wasm, looking at prior research and new equations to understand...
                 Researching key works :
                 "An Effective Approach for Vocal Melody Extraction from Polyphonic Music on GPU" by Yao et al (2013)
-                "Vocality-Sensitive Melody Extraction from Popular Songs" by Chien and Wang (2022)
+                "Vocality-Sensitive Melody Extraction from Popular Songs" by Chien and Wang (2009)
             </section>
 
             <section id="reflection" className="min-h-screen max-w-screen items-center text-center w-[80%]">
