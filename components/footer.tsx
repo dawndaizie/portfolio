@@ -10,7 +10,7 @@ const DANCES = [
     "/footer/dance-3.webp",
 ];
 const POUT = "/footer/pout.webp";
-const PLACEHOLDER = "/applebear.svg";
+const PLACEHOLDER = "/fishblackbean.png";
 
 
 export default function Footer() {

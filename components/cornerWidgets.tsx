@@ -153,7 +153,7 @@ export default function CornerWidgets() {
           visible ? 'is-visible' : ''
         }`}
       >
-        <img src="/footer/scrollUp.png" className="aspect-auto hover:-rotate-7 hover:scale-102 duration-200"/>
+        <img src="/footer/scrollup.svg" className="aspect-auto hover:-rotate-7 hover:scale-102 duration-200 opacity-75"/>
        
       </button>
     </div>

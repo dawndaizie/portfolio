@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 
 export default function MovingBG() {
-  const imageSize = 30;
+  const imageSize = 45;
   const gap = 40;
   const tileSize = imageSize + gap;
 
@@ -42,7 +42,7 @@ export default function MovingBG() {
       setTileUrl(canvas.toDataURL('image/svg'));
     };
 
-    image.src = '/base.svg';
+    image.src = '/fishivory.svg';
 
     return () => {
       cancelled = true;
@@ -56,7 +56,7 @@ export default function MovingBG() {
       className="pointer-events-none fixed inset-0 -z-10 min-h-screen w-screen overflow-hidden bg-(--tea)"
     >
       <div
-        className="image-pattern absolute inset-0 opacity-55"
+        className="image-pattern absolute inset-0 "
         style={{
           backgroundImage: tileUrl ? `url("${tileUrl}")` : undefined,
           backgroundSize: `${tileSize}px ${tileSize}px`,

@@ -207,6 +207,17 @@ export default function About() {
                                 </p>
                             </div>
 
+                            <div>
+                                <h3>
+                                    FAQ
+                                </h3>
+                                <div>
+                                    <div>Q:So, what do you do exactly?</div>
+                                    <div>Q:Do you take commissions/clients?</div>
+                                    <div>Q: why the fish?</div>
+                                </div>
+                            </div>
+
                             <p className="mt-auto pt-8 text-right font-dot text-[10px] leading-5 text-(--blackbean)/60">
                                 a work in progress, just like me :P
                             </p>
