@@ -37,17 +37,6 @@ export default function Projects() {
     },
 
     {
-      title: "Charm",
-      image: "/banner.png",
-      sections: ["design"],
-      tags: ["brand design"],
-      link: "/projects/charm",
-      descriptor: "Branding for a mature, elegant, yet modern tea company.",
-      stickerDeco: '⋆˚🐾｡ I <3 TEA',
-      locked: false,
-    },
-
-    {
       title: "CocoCoins",
       image: "/banner.png",
       sections: ["dev", "design"],
