@@ -70,18 +70,6 @@ export default function Projects() {
     },
 
     {
-      title: "Javapaws",
-      image: "/banner.png",
-      sections: ["dev"],
-      tags: ["game dev", "visual dev"],
-      link: "/projects/javapaws",
-      descriptor: "A cozy cafe management and character interaction game.",
-      stickerDeco: '⋆˚🐾｡ bunny boba',
-      locked: true,
-
-    },
-
-    {
       title: "mariposa",
       image: "/banner.png",
       sections: ["dev", "favorites"],
@@ -104,11 +92,11 @@ export default function Projects() {
     },
 
     {
-      title: "Pippokey",
+      title: "Queue",
       image: "/banner.png",
       sections: ["art", "favorites"],
       tags: ["animation", "visual dev"],
-      link: "/projects/pippokey",
+      link: "/projects/queue",
       descriptor: "Cutesy duck and friends have to work for the rest of their lives!!",
       stickerDeco: '⋆˚🐾｡ stupid duck',
       locked: false,
