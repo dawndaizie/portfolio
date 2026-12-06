@@ -29,7 +29,8 @@ export default function twee() {
                         </h1>
 
                         <p className="mt-5 max-w-[38ch] font-dot text-base leading-relaxed tracking-[0.06em] sm:text-lg">
-                            Playful artisan brand identity and menu system for a boutique home bakery.                        </p>
+                            Playful artisan brand identity and menu system for a boutique home bakery.                       
+                            </p>
 
                         <dl className="mt-7 grid grid-cols-1 gap-5 border-t border-(--blackbean)/15 pt-5 sm:grid-cols-[minmax(0,1fr)_auto] sm:gap-8">
                             <div className="min-w-0">
