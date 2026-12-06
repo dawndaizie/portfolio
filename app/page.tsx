@@ -96,16 +96,6 @@ export default function Home() {
 
     },
 
-    {
-      title: "Skin to Skin",
-      image: "/banner.png",
-      sections: ["design"],
-      tags: ["ui/ux design"],
-      link: "/projects/skin-to-skin",
-      descriptor: "Mobile UX case study focused on mindful self-care routines.",
-      stickerDeco: '⋆˚🐾｡ self care routines',
-      locked: false,
-    },
 
     {
       title: "Smart Evaluator",
