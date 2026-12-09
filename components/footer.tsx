@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import Image from 'next/image';
 import { showNotice } from './notice';
+import { motion, useAnimation, useReducedMotion } from 'framer-motion';
 
 const DANCES = [
     "/footer/dance-1.webp",
@@ -16,6 +17,9 @@ const PLACEHOLDER = "/fishblackbean.png";
 export default function Footer() {
     const [copied, setCopied] = useState(false);
     const email = 'dawniqsteele@gmail.com';
+    const controls = useAnimation();
+    const reduceMotion = useReducedMotion();
+
 
     const handleCopy = async (e: React.MouseEvent) => {
         e.preventDefault();
@@ -48,8 +52,11 @@ export default function Footer() {
             : DANCES[danceIndex]
         : PLACEHOLDER;
 
+
+    // reminder to adjust here to change interactivity -- me fishing, more congruent
+
     const handleDanceClick = () => {
-        if (!isPouting) {
+        {/* if (!isPouting) {
             setIsPouting(true);
 
             showNotice(
@@ -63,13 +70,28 @@ export default function Footer() {
         setIsPouting(false);
 
         showNotice('okay, got it!');
+        */}
+        showNotice('hey, im trying to concentrate here...');
+        controls.stop();
+        controls.set({ x: 0 });
+
+        if (reduceMotion) return;
+
+        void controls.start({
+            x: [0, -2, 2, -1, 1, 0],
+            transition: {
+                duration: 0.3,
+                ease: 'easeInOut',
+            },
+        });
     };
     return (
         <div className="footer mt-16 w-full px-4 pb-8 pt-10 font-dot tracking-[0.2em] sm:px-8">
             <div className="mx-auto flex w-full max-w-6xl flex-col items-center lg:flex-row md:items-center md:justify-start gap-17">
                 <div className="flex w-full max-w-[200px] shrink-0 flex-col items-center justify-center px-5 ">
-                    <button
+                    <motion.button
                         type="button"
+                        animate={controls}
                         onClick={handleDanceClick}
                         className="relative flex aspect-square w-full items-center justify-center p-2 transition-transform duration-150 hover:cursor-pointer active:scale-[0.97] "
                     >
@@ -83,11 +105,12 @@ export default function Footer() {
                             className="h-full w-full object-contain"
                             draggable={false}
                         />
-                    </button>
+                    </motion.button>
 
-                    <p className="mt-2 text-center font-dot text-[10px] leading-relaxed tracking-[0.06em] text-(--blackbean)">
+                    {/*<p className="mt-2 text-center font-dot text-[10px] leading-relaxed tracking-[0.06em] text-(--blackbean)">
                         {isPouting ? 'another chance?' : 'do a little dance'}
                     </p>
+                    */}
                 </div>
 
                 <div className="w-full text-sm p-6 pl-10 md:max-w-2xl md:flex-1 text-center">
