@@ -8,6 +8,7 @@ import Loader from "../components/loader";
 import Transition from "../components/transition";
 import localFont from "next/font/local";
 import MovingBG from "../components/movingBG";
+import ClickSound from '../components/clickSound';
 
 const space = Space_Mono({
   variable: "--font-space-mono",
@@ -58,7 +59,7 @@ export default function RootLayout({
 
           {/*<Loader>*/}
           <div className="relative z-10 min-h-dvh w-full items-center justify-between">
-
+            <ClickSound />
 
             <Nav />
             <main className="overlay relative min-w-0">

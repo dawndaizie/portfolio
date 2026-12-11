@@ -799,8 +799,8 @@ body {
 .scrollUpButton {
   display: grid;
   place-items: center;
-  width: 100px;
-  height: 100px;
+  width: 80px;
+  height: 80px;
   //padding: 1rem;
   border: 0;
   opacity: 0;
@@ -826,8 +826,8 @@ body {
   }
 
   @media (min-width: 768px) {
-    width: 100px;
-    height: 100px;
+    width: 80px;
+    height: 80px;
   }
 }
 
