@@ -670,6 +670,44 @@ body {
 }
 
 // **********************************************************************
+// ABOUT CLASSES
+
+.faq-item {
+  interpolate-size: allow-keywords;
+}
+
+.faq-item::details-content {
+  height: 0;
+  overflow: clip;
+  opacity: 0;
+  transition:
+    height 0.3s ease,
+    opacity 0.3s ease,
+    content-visibility 0.3s ease allow-discrete;
+}
+
+.faq-item[open]::details-content {
+  height: auto;
+  opacity: 1;
+}
+
+.faq-item .faq-icon {
+  transition: transform 0.2s ease;
+}
+
+.faq-item[open] .faq-icon {
+  transform: rotate(45deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faq-item::details-content,
+  .faq-item .faq-icon {
+    transition: none;
+  }
+}
+
+
+// **********************************************************************
 // NAVIGATION
 .nav {
   background-color: var(--ivory);

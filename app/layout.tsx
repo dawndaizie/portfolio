@@ -59,9 +59,10 @@ export default function RootLayout({
 
           {/*<Loader>*/}
           <div className="relative z-10 min-h-dvh w-full items-center justify-between">
-            <ClickSound />
+            
 
             <Nav />
+            {/*<ClickSound />*/}
             <main className="overlay relative min-w-0">
               <Transition>
                 <div className="">

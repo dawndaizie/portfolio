@@ -2,7 +2,7 @@
 
 import { useEffect } from 'react';
 
-const DEFAULT_SOUND = '/sounds/click_001.mp3';
+const DEFAULT_SOUND = '/sounds/click.mp3';
 
 export default function ClickSound() {
   useEffect(() => {
@@ -38,3 +38,5 @@ export default function ClickSound() {
 
   return null;
 }
+
+//// FIX!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!

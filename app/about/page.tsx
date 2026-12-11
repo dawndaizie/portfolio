@@ -48,6 +48,21 @@ const personalPhotos = [
     },
 ];
 
+const faqs = [
+    {
+        question: 'So, what do you do exactly?',
+        answer: 'uhhhh',
+    },
+    {
+        question: 'Do you take commissions/clients?',
+        answer: 'yuh',
+    },
+    {
+        question: 'Why the fish?',
+        answer: 'cuz they yum',
+    },
+];
+
 export default function About() {
     const [photoIndex, setPhotoIndex] = useState(0);
 
@@ -89,7 +104,6 @@ export default function About() {
 
                 <section
                     id="aboutme"
-                    aria-labelledby="bio-heading"
                     className="relative overflow-hidden rounded-xl border border-(--blackbean)/20 bg-(--ivory) shadow-[5px_6px_0_rgba(53,23,16,0.10)]"
                 >
 
@@ -195,8 +209,8 @@ export default function About() {
                                 <p>
                                     Whether I'm developing a game, animating a
                                     character, or designing an interface, I care about
-                                    creating experiences with personality. I also love 
-                                    researching and making sure my work is informed and 
+                                    creating experiences with personality. I also love
+                                    researching and making sure my work is informed and
                                     builds upon key ideas.
                                 </p>
                             </div>
@@ -207,14 +221,30 @@ export default function About() {
                                 </p>
                             </div>
 
-                            <div>
-                                <h3>
-                                    FAQ
+                            <div id="faq" className="mt-8 border-t border-dashed border-(--blackbean)/20 pt-5">
+                                <h3 id="faq" className="mb-3 font-dot text-[10px] uppercase tracking-[0.15em] text-(--wisteria)">
+                                    faq
                                 </h3>
-                                <div>
-                                    <div>Q:So, what do you do exactly?</div>
-                                    <div>Q:Do you take commissions/clients?</div>
-                                    <div>Q: why the fish?</div>
+
+                                <div className="space-y-2">
+                                    {faqs.map(({ question, answer }) => (
+                                        <details
+                                            key={question}
+                                            name="faq"
+                                            className="faq-item rounded-sm border border-(--blackbean)/20 bg-white/40 open:bg-(--tea)/30 open:shadow-[2px_3px_0_rgba(53,23,16,0.10)]"
+                                        >
+                                            <summary className="flex cursor-pointer list-none items-center justify-between gap-3 px-3 py-2.5 text-xs leading-5 marker:hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--wisteria) [&::-webkit-details-marker]:hidden">
+                                                <span>{question}</span>
+                                                <span aria-hidden="true" className="faq-icon text-sm text-(--wisteria)">
+                                                    +
+                                                </span>
+                                            </summary>
+
+                                            <p className="border-t border-dashed border-(--blackbean)/20 px-3 py-3 text-xs leading-6">
+                                                {answer}
+                                            </p>
+                                        </details>
+                                    ))}
                                 </div>
                             </div>
 
