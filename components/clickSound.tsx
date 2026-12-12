@@ -2,7 +2,7 @@
 
 import { useEffect } from 'react';
 
-const DEFAULT_SOUND = '/sounds/click.mp3';
+const DEFAULT_SOUND = '/sounds/switch_002.ogg';
 
 export default function ClickSound() {
   useEffect(() => {
@@ -18,7 +18,7 @@ export default function ClickSound() {
   }
 
   const copy = base.cloneNode() as HTMLAudioElement;
-  copy.volume = 0.4;
+  copy.volume = 0.2;
   copy.play().catch((err) => console.warn('Sound blocked:', err));
 };
 

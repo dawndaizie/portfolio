@@ -146,6 +146,7 @@ export default function CornerWidgets() {
       <button
         type="button"
         onClick={scrollToTop}
+        data-sound="/sounds/switch_001.ogg"
         aria-label="Scroll to top"
         aria-hidden={!visible}
         tabIndex={visible ? 0 : -1}

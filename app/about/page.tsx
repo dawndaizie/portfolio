@@ -230,6 +230,7 @@ export default function About() {
                                     {faqs.map(({ question, answer }) => (
                                         <details
                                             key={question}
+                                            data-sound="/sounds/switch_001.ogg"
                                             name="faq"
                                             className="faq-item rounded-sm border border-(--blackbean)/20 bg-white/40 open:bg-(--tea)/30 open:shadow-[2px_3px_0_rgba(53,23,16,0.10)]"
                                         >

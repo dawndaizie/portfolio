@@ -59,6 +59,7 @@ export default function Nav() {
                                 <Link
                                     key={link.href}
                                     href={link.href}
+                                    data-sound="/sounds/switch_001.ogg"
                                     aria-current={pathname === link.href ? 'page' : undefined}
                                     className="navLink px-3 py-2"
                                 >
@@ -106,6 +107,7 @@ export default function Nav() {
                                     key={link.href}
                                     href={link.href}
                                     onClick={() => setIsMobileMenuOpen(false)}
+                                    data-sound="/sounds/switch_001.ogg"
                                     aria-current={pathname === link.href ? 'page' : undefined}
                                     tabIndex={isMobileMenuOpen ? 0 : -1}
                                     className="navLink block px-3 py-2 text-base font-medium"

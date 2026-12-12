@@ -62,7 +62,7 @@ export default function RootLayout({
             
 
             <Nav />
-            {/*<ClickSound />*/}
+            <ClickSound />
             <main className="overlay relative min-w-0">
               <Transition>
                 <div className="">

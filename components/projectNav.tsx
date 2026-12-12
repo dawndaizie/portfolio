@@ -41,6 +41,7 @@ export default function ProjectNav({
               <li key={tag.id}>
                 <button
                   type="button"
+                  data-sound="/sounds/switch_001.ogg"
                   onClick={() => scrollTo(tag.id)}
                   className="w-full text-left transition-colors hover:text-(--wisteria) active:scale-95"
                 >
@@ -82,6 +83,7 @@ export default function ProjectNav({
               <li key={tag.id}>
                 <button
                   type="button"
+                  data-sound="/sounds/switch_001.ogg"
                   onClick={() => scrollTo(tag.id)}
                   className="group flex w-full items-center gap-1.5 text-left text-(--blackbean) transition-colors hover:text-(--wisteria)"
                 >
