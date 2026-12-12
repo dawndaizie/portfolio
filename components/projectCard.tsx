@@ -142,6 +142,7 @@ const reduceMotion = useReducedMotion();
 
           <button
             type="button"
+            data-sound="/sounds/switch_006.ogg"
             className="projectCard-lockedTrigger"
             onClick={handleLockedClick}
             aria-label={`${project.title}: project in progress. Show availability message.`}
