@@ -133,6 +133,7 @@ export default function CornerWidgets() {
 
             <button
               type="button"
+              data-sound="/sounds/switch_001.ogg"
               className="notice__close"
               onClick={dismissNotice}
               aria-label="Dismiss project message"

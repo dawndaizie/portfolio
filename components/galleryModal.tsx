@@ -151,6 +151,7 @@ export default function GalleryModal({
 
             <button
               ref={closeButtonRef}
+              data-sound="/sounds/switch_001.ogg"
               type="button"
               className="galleryModal__button galleryModal__close"
               onClick={() => callbacksRef.current.onClose()}
