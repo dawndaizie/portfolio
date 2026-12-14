@@ -534,3 +534,6 @@ export default function PlayPage() {
     </main>
   );
 }
+
+
+// change mobile vers to be a stack you shift through

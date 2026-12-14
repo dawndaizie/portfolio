@@ -14,6 +14,7 @@ import { showNotice } from '../components/notice';
 export default function Home() {
 
   const sections = ["favorites", "dev", "design", "art"];
+  {/*update */}
   const projects: ToploaderProject[] = [
     {
       title: "Bite Me",
@@ -106,17 +107,6 @@ export default function Home() {
       descriptor: "here are a bunch of words...",
       stickerDeco: '⋆˚🐾｡ MRO analysis',
       locked: false,
-    },
-
-    {
-      title: "Three stops till homebound",
-      image: "/banner.png",
-      sections: ["dev"],
-      tags: ["game dev"],
-      link: "/projects/tsth",
-      descriptor: "A train ride home changes your luck.",
-      stickerDeco: '⋆˚🐾｡ lucky number',
-      locked: true,
     },
 
     {

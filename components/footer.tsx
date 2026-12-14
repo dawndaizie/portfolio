@@ -94,6 +94,7 @@ export default function Footer() {
                         type="button"
                         animate={controls}
                         onClick={handleDanceClick}
+                        data-sound="/sounds/switch_006.ogg"
                         className="relative flex aspect-square w-full items-center justify-center p-2 transition-transform duration-150 hover:cursor-pointer active:scale-[0.97] "
                     >
                         <Image
