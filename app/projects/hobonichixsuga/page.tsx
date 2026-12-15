@@ -12,7 +12,7 @@ const navSections = [
 ];
 
 
-export default function aboutfacexSUGA() {
+export default function hobonichixSUGA() {
     return(
           <main className="font-space relative flex w-full flex-col items-center text-(--blackbean)">
                     <section id="hero" className="mx-auto mt-12 w-full max-w-6xl px-4 pb-12 pt-8 text-(--blackbean) sm:mt-16 sm:px-6 md:pb-16 md:pt-12">
@@ -30,11 +30,11 @@ export default function aboutfacexSUGA() {
                                 </div>
         
                                 <h1 className="break-words font-redact text-5xl font-normal leading-[1.05] tracking-tight sm:text-6xl xl:text-7xl">
-                                    aboutface x SUGA collab
+                                    hobonichi x SUGA collab
                                 </h1>
         
                                 <p className="mt-5 max-w-[38ch] font-dot text-base leading-relaxed tracking-[0.06em] sm:text-lg">
-                                    A potential pitch
+                                    A mock brand campaign between Hobonichi and SUGA from BTS.
                                 </p>
         
                                 <dl className="mt-7 grid grid-cols-1 gap-5 border-t border-(--blackbean)/15 pt-5 sm:grid-cols-[minmax(0,1fr)_auto] sm:gap-8">
