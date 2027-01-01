@@ -140,7 +140,7 @@ export default function About() {
                             </p>
 
                             <h2 className="mt-2 text-2xl sm:text-3xl">
-                                Dawniqueca
+                                dawn
                             </h2>
 
                             <div className="mt-6 w-full max-w-sm">
@@ -162,10 +162,10 @@ export default function About() {
 
                             <div className="mt-7 flex w-full flex-col items-center gap-3 border-t border-dashed border-(--blackbean)/20 pt-5">
                                 <a
-                                    href="mailto:dawniqsteele@gmail.com"
+                                    href="mailto:hello@dawndaizie.com"
                                     className="break-all text-xs text-(--wisteria) underline decoration-dashed underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4"
                                 >
-                                    dawniqsteele@gmail.com
+                                    hello@dawndaizie.com
                                 </a>
 
                                 <a
@@ -192,7 +192,7 @@ export default function About() {
 
                             <div className="max-w-prose space-y-5 text-sm leading-7">
                                 <p>
-                                    I'm Dawniqueca, a multidisciplinary designer
+                                    I'm Dawn, a multidisciplinary designer
                                     who likes bringing art and technology into the
                                     same conversation.
                                 </p>
@@ -433,7 +433,7 @@ export default function About() {
                             </div>
 
                             <p className="mt-4 border-b border-(--blackbean)/25 pb-2 text-[11px]">
-                                issued to: Dawniqueca
+                                issued to: Dawn
                             </p>
 
                             <p className="mt-4 font-dot text-[9px] uppercase tracking-[0.12em]">

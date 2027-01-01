@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: 'Googlebot-Image', disallow: '/' },
       { userAgent: '*', allow: '/' },
     ],
-    sitemap: 'https://dawniquecasteele.com/sitemap.xml',
+    sitemap: 'https://dawndaizie.com/sitemap.xml',
   };
 }

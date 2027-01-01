@@ -41,8 +41,8 @@ const emoji = localFont({
 
 
 export const metadata: Metadata = {
-  title: "dawniqueca steele ⋆˚ೀ",
-  description: "Portfolio of Dawniqueca Steele: game/swe development, animation, graphic design, and UI/UX.",
+  title: "dawn steele ⋆˚ೀ",
+  description: "Portfolio of Dawn Steele: game/swe development, animation, graphic design, and UI/UX.",
 };
 
 export default function RootLayout({

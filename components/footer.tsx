@@ -21,7 +21,7 @@ const START_DELAY = 1500;
 export default function Footer() {
     const router = useRouter();
     const [copied, setCopied] = useState(false);
-    const email = 'dawniqsteele@gmail.com';
+    const email = 'hello@dawndaizie.com';
     const controls = useAnimation();
     const reduceMotion = useReducedMotion();
 
@@ -167,7 +167,7 @@ export default function Footer() {
 
 
                     <div className="mt-6 flex-row text-xs items-center sm:flex-row sm:items-center text-(--blackbean) font-dot tracking-[0.15em]">
-                        <p className="">© 2026 code + design by dawniqueca steele</p>
+                        <p className="">© 2026 code + design by dawn steele</p>
                         <p className=""> made with love and enough coffee to crash out ⋆˚ೀ
                         </p>
                     </div>

@@ -142,25 +142,6 @@ export default function Home() {
       ? projects
       : projects.filter((p) => p.sections.includes(active))
 
-  const nameClick = () => {
-    showNotice(
-      `My name is pronounced 'daw-nee-qua'. You can also call me Dawn, if that floats your boat.`
-    )
-    controls.stop();
-    controls.set({ x: 0 });
-
-    if (reduceMotion) return;
-
-    void controls.start({
-      x: [0, -2, 2, -1, 1, 0],
-      transition: {
-        duration: 0.3,
-        ease: 'easeInOut',
-      },
-    });
-  };
-
-
   return (
     <main className="font-space min-h-screen max-w-full flex flex-col items-center justify-center text-(--blackbean)">
 
@@ -171,22 +152,15 @@ export default function Home() {
           </h3>
           <h1 className="text-5xl sm:text-6xl md:text-7xl xl:text-8xl font-redact m-2 text-center">
 
-            <motion.button
-              type="button"
-              className="cursor-pointer"
-              animate={controls}
-              onClick={nameClick}
-              aria-label="dawniqueca steele — show pronunciation and nickname"
-            >
+           
               <DitherEffect
-                text="dawniqueca steele"
+                text="dawnsteele"
                 startDelay={600}
                 stagger={75}
                 scrambleDuration={200}
                 swapInterval={70}
                 onComplete={() => setNameComplete(true)}
               />
-            </motion.button>
           </h1>
 
          
@@ -217,7 +191,7 @@ export default function Home() {
           <Image
             data-hero-image="true"
             src="/hero-animation.png"
-            alt="An animated chibi illustration of Dawniqueca"
+            alt="animated chibi"
             width={800}
             height={800}
             priority
