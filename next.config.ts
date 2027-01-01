@@ -7,6 +7,7 @@ const nextConfig: NextConfig = {
 
 module.exports = {
   allowedDevOrigins: ['10.0.0.233'],
+  
 }
 
 export default nextConfig;
